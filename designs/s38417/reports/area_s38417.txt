@@ -1,0 +1,29 @@
+ 
+****************************************
+Report : area
+Design : s38417
+Version: V-2023.12
+Date   : Tue Feb 24 00:25:29 2026
+****************************************
+
+Library(s) Used:
+
+    saed90nm_max_htm_hvt_ccs (File: /home/c2user12/VLD25012/saed90nm_max_htm_hvt_ccs.db)
+
+Number of ports:                         5043
+Number of nets:                         11802
+Number of cells:                         8501
+Number of combinational cells:           5229
+Number of sequential cells:              1636
+Number of macros/black boxes:               0
+Number of buf/inv:                       1969
+Number of references:                    1689
+
+Combinational area:              46294.732894
+Buf/Inv area:                    11616.768258
+Noncombinational area:           40837.938705
+Macro/Black Box area:                0.000000
+Net Interconnect area:            7305.226158
+
+Total cell area:                 87132.671599
+Total area:                      94437.897758
